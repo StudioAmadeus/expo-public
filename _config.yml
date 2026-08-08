@@ -1,0 +1,9 @@
+# EXPO — public surface (TC-145: its own repo; served at /expo-public/).
+# $0 by architecture (TC-47): GitHub Pages, no theme, no plugins beyond the
+# Pages defaults, no accounts, no payments, no analytics. The dress is one
+# hand-written stylesheet (assets/site.css) and one layout — the almanack
+# in print (director's word 2026-07-29). Pages carry no front matter
+# (published files are byte-immutable); the Pages defaults bind the layout.
+title: Studio Amadeus
+description: A small lab that builds a disciplined trading machine and publishes its receipts — the graveyard, not the returns.
+baseurl: "/expo-public"
