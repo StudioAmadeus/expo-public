@@ -35,6 +35,8 @@ remains the artifact of record.
 - [The generator hit a wall, and the wall went into the record](011-generator-wall.md)
 - [The machine told us it was fine. It was wrong four times.](012-the-machine-told-us-it-was-fine.md)
 - [The museum was about to publish 147,000 launches with a death table that was 100% unclassified](013-three-numbers-not-one.md)
+- [The strategy that never traded, traded — and then left for a reason nobody had written down](014-the-strategy-that-never-traded.md)
+- [Our screen had never once been wrong, because we had never let it be](015-a-screen-that-could-not-be-wrong.md)
 
 ---
 
