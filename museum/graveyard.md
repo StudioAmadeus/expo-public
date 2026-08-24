@@ -2,11 +2,11 @@
 
 **In plain words:** every trading idea this machine has tested and killed, on the record forever. Each was generated blind, locked with a fingerprint before any test ran, and judged by deterministic code against a bar that only rises. Dead ideas are the one cargo that always crosses the publication boundary — the living roster never renders here.
 
-19 dead trials. The registry stamps registration; the gauntlet judges at the door, so each date below is both.
+29 dead trials. The registry stamps registration; the gauntlet judges at the door, so each date below is both.
 
 ## #2 — Panic-Selloff Snapback Reversion
 
-Family `mean_reversion` · died of **negative-evidence** · registered & judged 2026-07-17 · manifest `2f00045d8147…` · spec `e3347d7c321e…`
+Family `mean_reversion` · died of **negative-evidence** · registered & judged 2026-07-17 · manifest `2f00045d8147…` · spec `1592405fd4a3…`
 
 Cause of death, verbatim from the verdict: working set: Sharpe -0.29 ≤ 0
 
@@ -14,7 +14,7 @@ Cause of death, verbatim from the verdict: working set: Sharpe -0.29 ≤ 0
 
 ## #3 — Volatility Contraction Expansion Trend
 
-Family `volatility` · died of **fragile-peak** · registered & judged 2026-07-17 · manifest `b643c17ece19…` · spec `974b38c58134…`
+Family `volatility` · died of **fragile-peak** · registered & judged 2026-07-17 · manifest `b643c17ece19…` · spec `c9c8a7073f43…`
 
 Cause of death, verbatim from the verdict: fragile peak: a ±20% parameter variant flips Sharpe non-positive
 
@@ -22,7 +22,7 @@ Cause of death, verbatim from the verdict: fragile peak: a ±20% parameter varia
 
 ## #4 — Volatility Regime Momentum Filter
 
-Family `volatility` · died of **negative-evidence** · registered & judged 2026-07-17 · manifest `cd059c950f57…` · spec `a0a8e05e3666…`
+Family `volatility` · died of **negative-evidence** · registered & judged 2026-07-17 · manifest `cd059c950f57…` · spec `c99d73dd929f…`
 
 Cause of death, verbatim from the verdict: working set: zero trades — spec never triggers
 
@@ -30,7 +30,7 @@ Cause of death, verbatim from the verdict: working set: zero trades — spec nev
 
 ## #5 — Dual EMA Trend Persistence with Secular Filter
 
-Family `trend` · died of **negative-evidence** · registered & judged 2026-07-17 · manifest `4f44d8b7a79b…` · spec `91ba33e31a8b…`
+Family `trend` · died of **negative-evidence** · registered & judged 2026-07-17 · manifest `4f44d8b7a79b…` · spec `3b1c7635338a…`
 
 Cause of death, verbatim from the verdict: working set: Sharpe -1.04 ≤ 0
 
@@ -38,7 +38,7 @@ Cause of death, verbatim from the verdict: working set: Sharpe -1.04 ≤ 0
 
 ## #6 — Donchian Breakout with Trend Confirmation
 
-Family `breakout` · died of **fee-killed** · registered & judged 2026-07-17 · manifest `453912307882…` · spec `3ceca6345e12…`
+Family `breakout` · died of **fee-killed** · registered & judged 2026-07-17 · manifest `453912307882…` · spec `002d332f4dbf…`
 
 Cause of death, verbatim from the verdict: working set: Sharpe -3.14 ≤ 0
 
@@ -46,7 +46,7 @@ Cause of death, verbatim from the verdict: working set: Sharpe -3.14 ≤ 0
 
 ## #7 — Capitulation Volatility Spike Reversion
 
-Family `mean_reversion` · died of **negative-evidence** · registered & judged 2026-07-17 · manifest `f5cba2cc25ea…` · spec `f576716b9a8b…`
+Family `mean_reversion` · died of **negative-evidence** · registered & judged 2026-07-17 · manifest `f5cba2cc25ea…` · spec `c5eb8461fe74…`
 
 Cause of death, verbatim from the verdict: working set: zero trades — spec never triggers
 
@@ -54,7 +54,7 @@ Cause of death, verbatim from the verdict: working set: zero trades — spec nev
 
 ## #8 — Multi-Month Momentum Drift Continuation
 
-Family `trend` · died of **bar-killed** · registered & judged 2026-07-17 · manifest `fb6e5fca91de…` · spec `9205fd339a3c…`
+Family `trend` · died of **bar-killed** · registered & judged 2026-07-17 · manifest `fb6e5fca91de…` · spec `c2bb9e4251d8…`
 
 Cause of death, verbatim from the verdict: lockbox: Sharpe 0.41 below bar 0.46 (bench 0, formula 0.46)
 
@@ -62,7 +62,7 @@ Cause of death, verbatim from the verdict: lockbox: Sharpe 0.41 below bar 0.46 (
 
 ## #9 — Calm Regime Trend Persistence
 
-Family `volatility` · died of **fee-killed** · registered & judged 2026-07-17 · manifest `5eab009ce8a9…` · spec `84c9de4537a2…`
+Family `volatility` · died of **fee-killed** · registered & judged 2026-07-17 · manifest `5eab009ce8a9…` · spec `6c978e3c0e3f…`
 
 Cause of death, verbatim from the verdict: working set: Sharpe -0.34 ≤ 0
 
@@ -70,7 +70,7 @@ Cause of death, verbatim from the verdict: working set: Sharpe -0.34 ≤ 0
 
 ## #10 — Momentum Acceleration Crossover
 
-Family `trend` · died of **fragile-peak** · registered & judged 2026-07-17 · manifest `1654bbd087d3…` · spec `040fd7ac49de…`
+Family `trend` · died of **fragile-peak** · registered & judged 2026-07-17 · manifest `1654bbd087d3…` · spec `4002734964da…`
 
 Cause of death, verbatim from the verdict: fragile peak: a ±20% parameter variant flips Sharpe non-positive
 
@@ -78,7 +78,7 @@ Cause of death, verbatim from the verdict: fragile peak: a ±20% parameter varia
 
 ## #11 — Cross-Asset Donchian Breakout Breadth
 
-Family `breadth` · died of **bar-killed** · registered & judged 2026-07-24 · manifest `76d67301364f…` · spec `0cc33ba0fda4…`
+Family `breadth` · died of **bar-killed** · registered & judged 2026-07-24 · manifest `76d67301364f…` · spec `1dc846864e8a…`
 
 Cause of death, verbatim from the verdict: lockbox: Sharpe 0 below bar 0.51 (bench 0, formula 0.51)
 
@@ -86,7 +86,7 @@ Cause of death, verbatim from the verdict: lockbox: Sharpe 0 below bar 0.51 (ben
 
 ## #12 — Fear-Buying Trend Compliance Long
 
-Family `discipline_gated` · died of **fragile-peak** · registered & judged 2026-07-24 · manifest `28f33600f635…` · spec `1ec974e0f0dc…`
+Family `discipline_gated` · died of **fragile-peak** · registered & judged 2026-07-24 · manifest `28f33600f635…` · spec `d9798b86d14a…`
 
 Cause of death, verbatim from the verdict: fragile peak: a ±20% parameter variant flips Sharpe non-positive
 
@@ -94,7 +94,7 @@ Cause of death, verbatim from the verdict: fragile peak: a ±20% parameter varia
 
 ## #13 — Calm-Regime Volatility Persistence Long (Daily)
 
-Family `volatility` · died of **fragile-peak** · registered & judged 2026-07-24 · manifest `0ad025ec4a91…` · spec `300876838c09…`
+Family `volatility` · died of **fragile-peak** · registered & judged 2026-07-24 · manifest `0ad025ec4a91…` · spec `641aebe3d1a3…`
 
 Cause of death, verbatim from the verdict: fragile peak: a ±20% parameter variant flips Sharpe non-positive
 
@@ -102,7 +102,7 @@ Cause of death, verbatim from the verdict: fragile peak: a ±20% parameter varia
 
 ## #14 — Multi-Month Momentum Threshold with Vol-Gated Entry
 
-Family `trend` · died of **bar-killed** · registered & judged 2026-07-24 · manifest `5fc9fd082739…` · spec `8f1ed1cab676…`
+Family `trend` · died of **bar-killed** · registered & judged 2026-07-24 · manifest `5fc9fd082739…` · spec `e57ad65e28c8…`
 
 Cause of death, verbatim from the verdict: lockbox: Sharpe 0 below bar 0.51 (bench 0, formula 0.51)
 
@@ -110,7 +110,7 @@ Cause of death, verbatim from the verdict: lockbox: Sharpe 0 below bar 0.51 (ben
 
 ## #15 — Calm Breakout Momentum Conjunction (4h)
 
-Family `vigilance_conjunction` · died of **fee-killed** · registered & judged 2026-07-24 · manifest `33463010004e…` · spec `60db8a4a7abf…`
+Family `vigilance_conjunction` · died of **fee-killed** · registered & judged 2026-07-24 · manifest `33463010004e…` · spec `c57fd3ab64dd…`
 
 Cause of death, verbatim from the verdict: working set: Sharpe -2.06 ≤ 0
 
@@ -118,7 +118,7 @@ Cause of death, verbatim from the verdict: working set: Sharpe -2.06 ≤ 0
 
 ## #16 — Participation-Confirmed Range Escape with Trailing Ride
 
-Family `breakout` · died of **bar-killed** · registered & judged 2026-07-31 · manifest `1dcc17872198…` · spec `af6803762aef…`
+Family `breakout` · died of **bar-killed** · registered & judged 2026-07-31 · manifest `1dcc17872198…` · spec `dddac08315a4…`
 
 Cause of death, verbatim from the verdict: lockbox: Sharpe -2.76 below bar 0.54 (bench 0, formula 0.54)
 
@@ -126,7 +126,7 @@ Cause of death, verbatim from the verdict: lockbox: Sharpe -2.76 below bar 0.54 
 
 ## #17 — Breadth-Held Multi-Month Momentum with Trailing Ride
 
-Family `trend` · died of **bar-killed** · registered & judged 2026-07-31 · manifest `5c81d5d5b9eb…` · spec `bce2cac42d43…`
+Family `trend` · died of **bar-killed** · registered & judged 2026-07-31 · manifest `5c81d5d5b9eb…` · spec `e0e96672403f…`
 
 Cause of death, verbatim from the verdict: lockbox: Sharpe 0 below bar 0.54 (bench 0, formula 0.54)
 
@@ -134,7 +134,7 @@ Cause of death, verbatim from the verdict: lockbox: Sharpe 0 below bar 0.54 (ben
 
 ## #18 — Capitulation-Volume Dip Conjunction in Secular Uptrend
 
-Family `vigilance_conjunction` · died of **negative-evidence** · registered & judged 2026-07-31 · manifest `2e7753fccc47…` · spec `f80d6580e25a…`
+Family `vigilance_conjunction` · died of **negative-evidence** · registered & judged 2026-07-31 · manifest `2e7753fccc47…` · spec `2edc79e9f6b8…`
 
 Cause of death, verbatim from the verdict: working set: Sharpe -0.19 ≤ 0
 
@@ -142,7 +142,7 @@ Cause of death, verbatim from the verdict: working set: Sharpe -0.19 ≤ 0
 
 ## #19 — Euphoria-Abstinence Trend Hold
 
-Family `discipline_gated` · died of **bar-killed** · registered & judged 2026-07-31 · manifest `46d912721616…` · spec `8e6a78e368a9…`
+Family `discipline_gated` · died of **bar-killed** · registered & judged 2026-07-31 · manifest `46d912721616…` · spec `d0863651dc43…`
 
 Cause of death, verbatim from the verdict: lockbox: Sharpe -1.55 below bar 0.54 (bench 0, formula 0.54)
 
@@ -150,11 +150,115 @@ Cause of death, verbatim from the verdict: lockbox: Sharpe -1.55 below bar 0.54 
 
 ## #20 — Banking-Week Flow Hold, Weekend Vacuum Abstinence
 
-Family `structural_mechanical` · died of **bar-killed** · registered & judged 2026-07-31 · manifest `a8b62937c805…` · spec `b9d3871882ee…`
+Family `structural_mechanical` · died of **bar-killed** · registered & judged 2026-07-31 · manifest `a8b62937c805…` · spec `4f83683f387f…`
 
 Cause of death, verbatim from the verdict: lockbox: Sharpe -1.88 below bar 0.54 (bench 0, formula 0.54)
 
 *The registry holds this trial's mechanism story, but its vocabulary does not clear the publication gate verbatim — the story is withheld, never rewritten. The epitaph above stands.*
+
+## #21 — BTC-Regime Alt Relative-Strength Continuation
+
+Family `trend` · died of **bar-killed** · registered & judged 2026-08-09 · manifest `8c8ddaa39a5f…` · spec `e960ba9a3ba1…`
+
+Cause of death, verbatim from the verdict: lockbox: Sharpe 0 below bar 0.57 (bench 0, formula 0.57)
+
+*The registry holds this trial's mechanism story, but its vocabulary does not clear the publication gate verbatim — the story is withheld, never rewritten. The epitaph above stands.*
+
+## #22 — (malformed generation)
+
+Family `n/a` · died of **invalid** · registered & judged 2026-08-09 · manifest `565565716f00…`
+
+Cause of death, verbatim from the verdict: [
+  {
+    "origin": "string",
+    "code": "too_big",
+    "maximum": 60,
+    "inclusive": true,
+    "path": [
+      "name"
+    ],
+    "message": "Too big: expected string to have <=60 characters"
+  }
+]
+
+> response failed schema validation
+
+## #23 — Alt Capitulation Snapback Under Intact BTC Regime
+
+Family `mean_reversion` · died of **negative-evidence** · registered & judged 2026-08-09 · manifest `565565716f00…` · spec `8e50a6940d42…`
+
+Cause of death, verbatim from the verdict: working set: Sharpe -0.05 ≤ 0
+
+*The registry holds this trial's mechanism story, but its vocabulary does not clear the publication gate verbatim — the story is withheld, never rewritten. The epitaph above stands.*
+
+## #24 — BTC Systemic-Vol Contraction Alt Trend Hold
+
+Family `volatility` · died of **fragile-peak** · registered & judged 2026-08-09 · manifest `213d88f61658…` · spec `0b2785c4cfd9…`
+
+Cause of death, verbatim from the verdict: fragile peak: a ±20% parameter variant flips Sharpe non-positive
+
+> Alt-coin drawdown disasters are not idiosyncratic — they are systemic deleveraging events that transmit through BTC. When BTC realized volatility expands above its own long baseline, cross-margin liquidation cascades and market-maker inventory pullbacks hit every alt simultaneously; when BTC vol sits below baseline, leverage rebuilds slowly and alt trends grind upward on genuine spot demand. The edge: hold alt uptrends ONLY while BTC's short-horizon vol is contracted relative to its own long-horizon vol — a market-wide risk gauge alt holders systematically ignore because they watch their coin's chart, not the major's vol regime. Costs are paid by vol-blind alt bagholders who stay exposed into systemic vol expansions and by leveraged longs liquidated in the cascades we sit out. This differs from the buried calm-regime corpses in two ways: the gate reads BTC (the systemic source), not the traded coin, and it is a RELATIVE vol comparison (short vol vs long vol on the same series) with no absolute threshold constant to be brittle around. Both prior batch entries are BTC-directional; this is BTC-vol-conditional — a distinct third family.
+
+## #25 — RS-Confirmed Range Escape vs BTC (Daily)
+
+Family `breakout` · died of **bar-killed** · registered & judged 2026-08-09 · manifest `ae92cad72dc2…` · spec `df52b41f4d8f…`
+
+Cause of death, verbatim from the verdict: lockbox: Sharpe -0.39 below bar 0.57 (bench 0, formula 0.57)
+
+*The registry holds this trial's mechanism story, but its vocabulary does not clear the publication gate verbatim — the story is withheld, never rewritten. The epitaph above stands.*
+
+## #26 — Cross-Sectional Alt Momentum Rotation with Absolute Gate
+
+Family `breadth` · died of **bar-killed** · registered & judged 2026-08-22 · manifest `a3d064579c1f…` · spec `40c309d3ee6d…`
+
+Cause of death, verbatim from the verdict: lockbox: Sharpe 0.55 below bar 1.44 (bench 1.44, formula 0.59)
+
+*The registry holds this trial's mechanism story, but its vocabulary does not clear the publication gate verbatim — the story is withheld, never rewritten. The epitaph above stands.*
+
+## #27 — title withheld
+
+Family `discipline_gated` · died of **negative-evidence** · registered & judged 2026-08-22 · manifest `fad185e2a422…` · spec `134dcb50fea0…`
+
+*The generator titled this trial itself, and the title does not clear the publication gate verbatim — it is withheld, never rewritten. The trial's number, family, death class and receipts below are the whole of its identity here.*
+
+Cause of death, verbatim from the verdict: working set: Sharpe -0.14 ≤ 0
+
+*The registry holds this trial's mechanism story, but its vocabulary does not clear the publication gate verbatim — the story is withheld, never rewritten. The epitaph above stands.*
+
+## #28 — Fresh-Capital Momentum Conjunction with Trailing Ride
+
+Family `vigilance_conjunction` · died of **bar-killed** · registered & judged 2026-08-22 · manifest `0494036885e9…` · spec `7d110b987340…`
+
+Cause of death, verbatim from the verdict: lockbox: Sharpe 0.4 below bar 0.85 (bench 0.85, formula 0.59)
+
+*The registry holds this trial's mechanism story, but its vocabulary does not clear the publication gate verbatim — the story is withheld, never rewritten. The epitaph above stands.*
+
+## #29 — BTC-Led Alt Momentum Spillover Drift
+
+Family `trend` · died of **bar-killed** · registered & judged 2026-08-22 · manifest `2c7d4a009371…` · spec `4edb068a5ef4…`
+
+Cause of death, verbatim from the verdict: lockbox: Sharpe -0.43 below bar 0.79 (bench 0.79, formula 0.59)
+
+> New capital enters crypto through BTC first (ETF flows, institutional mandates, retail on-ramps), then rotates outward into large alts with a lag of days to weeks as BTC gains embolden risk appetite. The alt crowd underreacts at the start of this rotation: they wait for their own coin to 'confirm' with a big move before buying, paying up later. This spec front-runs that inattention: it holds an alt only while BTC's trailing one-month momentum is strongly positive (fresh capital is demonstrably flowing in) AND the alt itself has turned above its 50-day mean (rotation has begun but is not exhausted). The counterparty is the late alt chaser who buys after the spillover is fully priced, and the alt holder who sells early into the first leg. This differs from the buried BTC-regime specs: those used BTC as a slow 200d ON/OFF filter or as a vol gate; here BTC's own momentum RATE is the leading signal, exploiting the unitless cross-series lead-lag shape directly. Position drops the moment either leg fails — no exit block, so the hold is exactly coextensive with the mechanism.
+
+## #30 — (malformed generation)
+
+Family `n/a` · died of **invalid** · registered & judged 2026-08-22 · manifest `ebfb1cc21b6d…`
+
+Cause of death, verbatim from the verdict: [
+  {
+    "origin": "string",
+    "code": "too_big",
+    "maximum": 1200,
+    "inclusive": true,
+    "path": [
+      "mechanism_story"
+    ],
+    "message": "Too big: expected string to have <=1200 characters"
+  }
+]
+
+> response failed schema validation
 
 ---
 

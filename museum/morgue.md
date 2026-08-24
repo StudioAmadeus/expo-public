@@ -4,9 +4,9 @@
 
 **What this is a sample of.** The machine watches the chain's new-pool feed. Until 2026-08-02 it read one page every 25 minutes, and a page covers about 1.4 minutes of creation time — so the launches below are roughly a **5-6% time-sliced sample** of everything that launched, against a measured rate of about 1,100 new pools an hour. It is a sample of *moments*, not of *winners*: whether a launch was observed does not depend on how it turned out, which is the property that makes the death rates below honest. From 2026-08-02 the feed is walked back to already-covered ground on every pass, so coverage is intended to be continuous — and the two periods are counted separately, because they are not the same population.
 
-**Point-in-time honesty, stated as law:** every number is captured on its fixed offset or recorded as a gap — late measurements become gaps, never backfilled rows. **Survivorship disclosure:** this archive is everything seen since 2026-07-28; 26 rows are excluded as NOT LAUNCHES — established tokens that merely gained a new pool, which the discovery feed cannot tell apart from a birth and the archive now can.
+**Point-in-time honesty, stated as law:** every number is captured on its fixed offset or recorded as a gap — late measurements become gaps, never backfilled rows. **Survivorship disclosure:** this archive is everything seen since 2026-07-28; 142 rows are excluded as NOT LAUNCHES — established tokens that merely gained a new pool, which the discovery feed cannot tell apart from a birth and the archive now can.
 
-**Three numbers, and they are not the same number.** **147,438** launches DISCOVERED · **18,847** FOLLOWED (given a snapshot ladder) · **246** JUDGED (aged a full week and classified). 1,560 crash-flagged so far.
+**Three numbers, and they are not the same number.** **646,439** launches DISCOVERED · **150,590** FOLLOWED (given a snapshot ladder) · **86,788** JUDGED (aged a full week and classified). 29,203 crash-flagged so far.
 
 Discovery is cheap and now runs continuously, so the first number is large and growing. Following a launch costs metered calls, so the second is a deliberately smaller set. A verdict needs a launch to survive to its week mark on our clock, so the third lags both by seven days. The death rates below are computed over the JUDGED set only — a share of a population that is almost entirely unjudged would not be a statistic.
 
@@ -14,11 +14,11 @@ Discovery is cheap and now runs continuously, so the first number is large and g
 
 | death class | count | share of judged |
 |---|---|---|
-| alive | 185 | 75% |
-| vanished | 46 | 19% |
-| deployer_dump | 10 | 4% |
-| lp_pull | 3 | 1% |
-| fade | 2 | 1% |
+| vanished | 77374 | 89% |
+| alive | 5064 | 6% |
+| fade | 2674 | 3% |
+| lp_pull | 1131 | 1% |
+| deployer_dump | 545 | 1% |
 
 Death classes stamp at launch+7 days over on-time snapshots only, so young cohorts sit unjudged until they age through the ladder — an honest lag, not a gap in the record. **`vanished`** means the price source answered and no longer lists the token at all: recorded as what it is, an absence, and never folded into a measured death class.
 

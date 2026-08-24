@@ -4,6 +4,7 @@
 
 | book | fills | notional (USD) | paid (USD) | avg bps | cap bypasses |
 |---|---|---|---|---|---|
+| forge-1-donchian | 4 | 306.74 | -0.01 | -0.4 | 0 |
 | prob-fartcoin | 1 | 80.00 | -0.01 | -1.6 | 0 |
 | prob-jlp | 1 | 80.00 | -0.01 | -1 | 0 |
 | prob-jup | 3 | 244.57 | 0.10 | 4.1 | 0 |
@@ -11,8 +12,9 @@
 | prob-ray | 3 | 233.66 | 0.16 | 6.7 | 0 |
 | rails | 1 | 87.59 | -0.02 | -2.2 | 0 |
 | s0-rebal | 5 | 387.33 | -0.01 | -0.3 | 0 |
-| s3-lite | 4 | 247.10 | 0.00 | 0.1 | 0 |
-| **total** | 19 | 1,440.25 | -0.12 | -0.8 | 0 |
+| s1-adaptive | 2 | 150.41 | 0.03 | 2.2 | 0 |
+| s3-lite | 7 | 402.41 | 0.02 | 0.6 | 0 |
+| **total** | 28 | 2,052.71 | -0.08 | -0.4 | 0 |
 
 Measured from each FILL's own quote receipt: both legs valued in USD at the fill's mark, the gap being the quoted LP fee plus price impact actually paid. A negative total means the quoted route beat the mark used to value the legs — price improvement, recorded as-is. Paper mode charges no router or priority fee, and says so on every receipt (§5). Costs are facts, not verdicts — the referee already nets them.
 
